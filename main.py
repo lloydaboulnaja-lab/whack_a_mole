@@ -14,7 +14,11 @@ pygame.display.set_caption("Whack A Mole!")
 
 game_state = "playing"
 
+last_moved = pygame.time.get_ticks()
+
 def playing():
+
+    global last_moved
 
     score = 0 
 
@@ -85,7 +89,7 @@ def playing():
    
     my_mole = Mole(rand_pos)
 
-    last_moved = pygame.time.get_ticks()
+    
     
     current_time = pygame.time.get_ticks()
     
@@ -126,7 +130,7 @@ def playing():
     
     
     
-    #return "playing"
+    return "playing"
     draw(f"SCORE: {score}",text_font, (12,98,205), 20, 20)
     
 
