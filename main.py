@@ -113,9 +113,9 @@ def playing():
             if my_mole.mole_rect.collidepoint(event.pos) == True:  # detecting if the mole has been hit
     
                 score += 1
-                print("HIT")
+                print("HIT!")
             else:
-                print("MISS")
+                print("MISS!")
     
     
     pygame.draw.circle(WIN, (131, 101, 57), (190,230), 49)
